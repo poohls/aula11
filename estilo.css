@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+#formulario {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+#campo {
+  flex: 1;
+  padding: 6px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#mensagem {
+  font-size: 0.9rem;
+  min-height: 1.2em;
+  margin: 4px 0;
+}
+
+#mensagem.erro {
+  color: red;
+}
+
+#mensagem.sucesso {
+  color: green;
+}
+
+#contador {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#lista li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+#lista li.comprado span.nome {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.data-hora {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-left: auto;
+}
+
+button.remover {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 4px;
+}
